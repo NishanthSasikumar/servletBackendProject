@@ -1,0 +1,5 @@
+com\servletbiodata\GetUserInfo.class
+com\servletbiodata\PostLogin.class
+com\servletbiodata\PostUserInfo.class
+com\servletbiodata\PostSignup.class
+com\servletbiodata\DBConnection.class
